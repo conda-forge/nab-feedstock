@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.34"
+  version: "0.0.35"
 
 recipe:
   name: nab
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/notatallshaw/nab/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 8deb00e38df71075c06c0fc799e89d1696a9f04dc582a47fe9a567fe17cd8c73
+  sha256: 22cd660c9f9c32bbb8823f29ae7ea8a902df84ac5d4aaf0e9cced64303e379f4
 
 build:
   number: 0
