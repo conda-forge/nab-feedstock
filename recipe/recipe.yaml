@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.35"
+  version: "0.0.36"
 
 recipe:
   name: nab
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/notatallshaw/nab/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 22cd660c9f9c32bbb8823f29ae7ea8a902df84ac5d4aaf0e9cced64303e379f4
+  sha256: d77e7f3a7bf49c5387248284e7534f74a4f7542e307bfa6513109bbe00733c68
 
 build:
   number: 0
@@ -275,25 +275,13 @@ outputs:
                 --ignore=nab-project/tests/test_deterministic_smoke_core.py
                 --ignore=nab-project/tests/test_repository_lock_markers.py
                 --ignore=nab-resolver/tests/test_range_benchmark.py
-                --ignore=tests/test_build_dists.py
-                --ignore=tests/test_check_boundaries.py
-                --ignore=tests/test_check_engine_markersets.py
-                --ignore=tests/test_check_test_results.py
-                --ignore=tests/test_cli_bijection.py
-                --ignore=tests/test_classifiers.py
+                --ignore=tests/tooling
                 --ignore=tests/test_cli_docs.py
-                --ignore=tests/test_cli_generated.py
                 --ignore=tests/test_contributing_docs.py
                 --ignore=tests/test_embedding_docs.py
                 --ignore=tests/config/test_environment.py
                 --ignore=tests/test_markerset_docs.py
                 --ignore=tests/test_readme_docs.py
-                --ignore=tests/test_refresh_locks.py
-                --ignore=tests/test_release.py
-                --ignore=tests/test_select_tests.py
-                --ignore=tests/test_type_check_scope.py
-                --ignore=tests/test_update_lock_pr.py
-                --ignore=tests/test_workspace_shape.py
     about:
       summary: PubGrub-based dependency resolver for Python packages
       license: MIT
